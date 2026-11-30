@@ -1,0 +1,1449 @@
+{
+ "generated": "2026-11-30",
+ "tasks": {
+  "plan": {
+   "en": "Planning",
+   "zh-TW": "企劃",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "plan.storyboard": {
+   "en": "Storyboard / scene sketch",
+   "zh-TW": "分鏡草圖",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "excalidraw",
+    "rea-video"
+   ]
+  },
+  "plan.script": {
+   "en": "Script / hook writing",
+   "zh-TW": "腳本",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "edit": {
+   "en": "Editing",
+   "zh-TW": "剪輯",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "edit.jump-cut": {
+   "en": "Jump cut / silence removal",
+   "zh-TW": "跳剪／去停頓",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "autocut",
+    "auto-editor"
+   ]
+  },
+  "edit.trim-concat": {
+   "en": "Trim & concat",
+   "zh-TW": "裁切與拼接",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "opencut",
+    "video-use",
+    "moviepy",
+    "openchatcut",
+    "agent-plugin",
+    "ffmpeg",
+    "hyperframes"
+   ]
+  },
+  "edit.reframe": {
+   "en": "Reframe to 9:16",
+   "zh-TW": "直式重構圖",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "ai-youtube-shorts-generator"
+   ]
+  },
+  "edit.highlight": {
+   "en": "Highlight / clip extraction",
+   "zh-TW": "精華切片",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "ai-youtube-shorts-generator"
+   ]
+  },
+  "captions": {
+   "en": "Captions",
+   "zh-TW": "字幕",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "captions.asr": {
+   "en": "Speech-to-text",
+   "zh-TW": "語音辨識",
+   "domains": [
+    "video",
+    "voice"
+   ],
+   "tools": [
+    "whisper",
+    "faster-whisper",
+    "buzz",
+    "flycut-caption",
+    "breeze-asr-25",
+    "videocaptioner",
+    "whisperx",
+    "autocut",
+    "handy",
+    "fluidvoice",
+    "fun-asr",
+    "fireredasr2s",
+    "asr-crosscheck",
+    "haoji"
+   ]
+  },
+  "captions.word-timing": {
+   "en": "Word-level timestamps",
+   "zh-TW": "逐字時間軸",
+   "domains": [
+    "video",
+    "voice"
+   ],
+   "tools": [
+    "whisper",
+    "whisperx"
+   ]
+  },
+  "captions.burn-in": {
+   "en": "Styled burn-in captions",
+   "zh-TW": "燒錄動態字幕",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "videocaptioner"
+   ]
+  },
+  "captions.translate": {
+   "en": "Subtitle translation",
+   "zh-TW": "字幕翻譯",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "buzz",
+    "videocaptioner",
+    "videolingo"
+   ]
+  },
+  "audio": {
+   "en": "Audio",
+   "zh-TW": "音訊",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "audio.sfx": {
+   "en": "Sound effects",
+   "zh-TW": "音效",
+   "domains": [
+    "video",
+    "music"
+   ],
+   "tools": [
+    "earshot",
+    "video-scoring",
+    "audiocraft",
+    "stable-audio-tools",
+    "bark"
+   ]
+  },
+  "audio.music": {
+   "en": "Music / BGM",
+   "zh-TW": "配樂",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "audio.denoise": {
+   "en": "Denoise / enhance",
+   "zh-TW": "降噪／人聲增強",
+   "domains": [
+    "video",
+    "voice"
+   ],
+   "tools": [
+    "deepfilternet",
+    "openaudiofix"
+   ]
+  },
+  "audio.loudness": {
+   "en": "Loudness / mastering",
+   "zh-TW": "響度標準化",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "ffmpeg-normalize",
+    "ffmpeg"
+   ]
+  },
+  "audio.separation": {
+   "en": "Vocal / stem separation",
+   "zh-TW": "人聲／分軌分離",
+   "domains": [
+    "video",
+    "music"
+   ],
+   "tools": [
+    "demucs",
+    "spleeter",
+    "ultimate-vocal-remover"
+   ]
+  },
+  "motion": {
+   "en": "Motion graphics",
+   "zh-TW": "動態圖像",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "tools": []
+  },
+  "motion.code-video": {
+   "en": "Programmatic video (code→video)",
+   "zh-TW": "程式化影片",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "open-design",
+    "remotion",
+    "video-shotcraft",
+    "openmotion",
+    "remotion-skills",
+    "fframes",
+    "motion-skills",
+    "motion-canvas",
+    "anidoodle",
+    "openmontage",
+    "hyperframes",
+    "lemo-opuscar",
+    "mg-styles-15"
+   ]
+  },
+  "motion.web-animation": {
+   "en": "Web animation libraries (timelines",
+   "zh-TW": "網頁動畫函式庫",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "tools": [
+    "animejs",
+    "motion",
+    "gsap",
+    "gsap-skills",
+    "papercraft",
+    "claudedesignskills",
+    "scroll-experience-skill",
+    "scroll-craft",
+    "motion-dev-animations-skill",
+    "animate-skill",
+    "css-animation-skill",
+    "transitions-dev"
+   ]
+  },
+  "motion.keyframe-editor": {
+   "en": "Keyframe / timeline editor",
+   "zh-TW": "關鍵影格編輯器",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "theatrejs"
+   ]
+  },
+  "motion.vector-lottie": {
+   "en": "Vector / Lottie animation",
+   "zh-TW": "向量／Lottie 動畫",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "tools": [
+    "lottie-web",
+    "pixel2motion",
+    "claudedesignskills",
+    "diffusionstudio-lottie"
+   ]
+  },
+  "motion.hand-drawn": {
+   "en": "Hand-drawn / painted 2D",
+   "zh-TW": "手繪 2D 動畫",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "claude-animation-base",
+    "anidoodle",
+    "opus-video-skills"
+   ]
+  },
+  "motion.kinetic-type": {
+   "en": "Kinetic typography",
+   "zh-TW": "動態文字",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "opus-video-skills"
+   ]
+  },
+  "motion.explainer": {
+   "en": "Explainer / math animation",
+   "zh-TW": "解說／數學動畫",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "motion-canvas"
+   ]
+  },
+  "motion.audio-reactive": {
+   "en": "Audio-reactive visuals",
+   "zh-TW": "聲音驅動視覺",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "astrofox",
+    "modv"
+   ]
+  },
+  "3d": {
+   "en": "3D",
+   "zh-TW": "3D",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "tools": []
+  },
+  "3d.web": {
+   "en": "Web 3D (browser)",
+   "zh-TW": "網頁 3D",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "tools": [
+    "threejs",
+    "react-three-fiber",
+    "babylonjs",
+    "scroll-world",
+    "threejs-skills",
+    "claudedesignskills"
+   ]
+  },
+  "3d.blender": {
+   "en": "Blender automation",
+   "zh-TW": "Blender 自動化",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "blender-mcp",
+    "blender-claymation-skill"
+   ]
+  },
+  "3d.engine": {
+   "en": "Headless 3D / VFX engines for agents",
+   "zh-TW": "給 agent 用的無頭 3D／特效引擎",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "vork"
+   ]
+  },
+  "gen": {
+   "en": "AI generation",
+   "zh-TW": "AI 生成",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "gen.text-to-video": {
+   "en": "Text to video",
+   "zh-TW": "文字生影片",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "comfyui",
+    "wan2-2",
+    "wan2-1",
+    "hunyuanvideo",
+    "ltx-video",
+    "ltx-2",
+    "fastvideo"
+   ]
+  },
+  "gen.image-to-video": {
+   "en": "Image to video",
+   "zh-TW": "圖片生影片",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "wan2-2",
+    "wan2-1",
+    "ltx-video",
+    "ltx-2",
+    "stability-generative-models"
+   ]
+  },
+  "gen.avatar": {
+   "en": "Talking avatar / lip-sync",
+   "zh-TW": "數位人／對嘴",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "ultralight-digital-human",
+    "livetalk"
+   ]
+  },
+  "gen.workflow": {
+   "en": "Generation workflow / node graph",
+   "zh-TW": "生成工作流（節點）",
+   "domains": [
+    "video",
+    "image"
+   ],
+   "tools": [
+    "comfyui",
+    "swarmui"
+   ]
+  },
+  "fx": {
+   "en": "Effects & enhancement",
+   "zh-TW": "特效與畫質",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "fx.upscale": {
+   "en": "Upscale / restore",
+   "zh-TW": "超解析／修復",
+   "domains": [
+    "video",
+    "image"
+   ],
+   "tools": [
+    "real-esrgan",
+    "video2x"
+   ]
+  },
+  "fx.interpolate": {
+   "en": "Frame interpolation",
+   "zh-TW": "補幀",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "fx.matting": {
+   "en": "Background removal",
+   "zh-TW": "去背",
+   "domains": [
+    "video",
+    "image"
+   ],
+   "tools": [
+    "rembg",
+    "birefnet"
+   ]
+  },
+  "fx.face-swap": {
+   "en": "Face swap / face manipulation",
+   "zh-TW": "換臉／臉部編修",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "facefusion"
+   ]
+  },
+  "design": {
+   "en": "Design & taste",
+   "zh-TW": "設計與質感",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "tools": []
+  },
+  "design.anti-slop": {
+   "en": "Anti-\"AI look\" design",
+   "zh-TW": "去 AI 味",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "tools": [
+    "hallmark",
+    "unslop",
+    "anthropic-frontend-design",
+    "ui-ux-pro-max-skill",
+    "make-interfaces-feel-better",
+    "styleseed",
+    "impeccable",
+    "taste-skill"
+   ]
+  },
+  "design.motion-principles": {
+   "en": "Motion design principles",
+   "zh-TW": "動態設計原則",
+   "domains": [
+    "video",
+    "motion"
+   ],
+   "tools": [
+    "lottiefiles-motion-design-skill",
+    "design-motion-principles"
+   ]
+  },
+  "design.workspace": {
+   "en": "AI design workspace",
+   "zh-TW": "AI 設計工作區",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "open-design"
+   ]
+  },
+  "style": {
+   "en": "Styles",
+   "zh-TW": "風格",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "style.library": {
+   "en": "Style packs / prompt libraries",
+   "zh-TW": "風格包／提示詞庫",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "blender-claymation-skill",
+    "anidoodle",
+    "lemo-opuscar",
+    "mg-styles-15",
+    "papercraft"
+   ]
+  },
+  "render": {
+   "en": "Render & encode",
+   "zh-TW": "算圖與轉檔",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "render.html-to-video": {
+   "en": "HTML → MP4",
+   "zh-TW": "HTML 轉影片",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "hyperframes",
+    "html-video"
+   ]
+  },
+  "render.code-to-video": {
+   "en": "Code framework render",
+   "zh-TW": "程式框架算圖",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "remotion"
+   ]
+  },
+  "render.encode": {
+   "en": "Encode / convert",
+   "zh-TW": "編碼轉檔",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "ffmpeg",
+    "ffmpeg-skill"
+   ]
+  },
+  "analysis": {
+   "en": "Analysis",
+   "zh-TW": "影片分析",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "analysis.scene-detect": {
+   "en": "Scene detection",
+   "zh-TW": "場景偵測",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "pyscenedetect"
+   ]
+  },
+  "pipeline": {
+   "en": "End-to-end pipelines",
+   "zh-TW": "一條龍流程",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "pipeline.short-form": {
+   "en": "Short-form / talking-head auto pipeline",
+   "zh-TW": "短影音／口播自動化",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "moneyprinterturbo",
+    "openmontage",
+    "brag"
+   ]
+  },
+  "pipeline.film": {
+   "en": "Agentic long-form / film production",
+   "zh-TW": "Agent 化長片／影視製作流程",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "waoowaoo",
+    "vimax",
+    "maestro",
+    "viralforge"
+   ]
+  },
+  "asset": {
+   "en": "Assets",
+   "zh-TW": "素材",
+   "domains": [
+    "video"
+   ],
+   "tools": []
+  },
+  "asset.download": {
+   "en": "Media download",
+   "zh-TW": "影音下載",
+   "domains": [
+    "video"
+   ],
+   "tools": [
+    "yt-dlp"
+   ]
+  },
+  "meta": {
+   "en": "Meta",
+   "zh-TW": "其他清單",
+   "domains": [
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "tools": []
+  },
+  "meta.collection": {
+   "en": "Other curated lists",
+   "zh-TW": "其他精選清單",
+   "domains": [
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "tools": [
+    "awesome-claude-video-skills",
+    "awesome-blender-seedance-workflow-usecases",
+    "awesome-claude-skills-travisvn",
+    "claude-code-frontend-design-toolkit",
+    "awesome-claude-design",
+    "awesome-ai-tools-for-ui",
+    "awesome-python-scientific-audio",
+    "awesome-ai-voice",
+    "awesome-llm-apps",
+    "awesome-ai-agents",
+    "awesome-musicdsp",
+    "openaudio",
+    "awesome-audio-dsp",
+    "awesome-juce"
+   ]
+  },
+  "ui": {
+   "en": "UI design",
+   "zh-TW": "UI 設計",
+   "domains": [
+    "motion"
+   ],
+   "tools": []
+  },
+  "ui.mobile-motion": {
+   "en": "Mobile / React Native motion",
+   "zh-TW": "手機／React Native 動態",
+   "domains": [
+    "motion"
+   ],
+   "tools": [
+    "software-mansion-skills"
+   ]
+  },
+  "ui.shaders": {
+   "en": "Shaders / generative visuals",
+   "zh-TW": "Shader／生成式視覺",
+   "domains": [
+    "motion"
+   ],
+   "tools": [
+    "shaders",
+    "paper-shaders"
+   ]
+  },
+  "ui.design-system": {
+   "en": "Design systems & component libraries",
+   "zh-TW": "設計系統與元件庫",
+   "domains": [
+    "motion"
+   ],
+   "tools": [
+    "ui-ux-pro-max-skill",
+    "nothing-design-skill",
+    "material-3-skill",
+    "naksha-studio",
+    "tailwind-v4-shadcn-skill",
+    "shadcnblocks-skill",
+    "shadcn-claude-skill",
+    "swiss-design-system",
+    "ux-ui-agent-skills",
+    "design-system-ops"
+   ]
+  },
+  "ui.tokens": {
+   "en": "Design tokens",
+   "zh-TW": "設計 Token",
+   "domains": [
+    "motion"
+   ],
+   "tools": [
+    "ux-ui-agent-skills",
+    "design-system-ops",
+    "design-tokens-skill"
+   ]
+  },
+  "ui.figma-handoff": {
+   "en": "Design → code / Figma handoff",
+   "zh-TW": "設計轉程式／Figma 交付",
+   "domains": [
+    "motion"
+   ],
+   "tools": [
+    "claude2figma",
+    "claude-code-design-skills",
+    "figma-skill"
+   ]
+  },
+  "ui.prototyping": {
+   "en": "Prototyping / design reviews",
+   "zh-TW": "原型與設計審查",
+   "domains": [
+    "motion"
+   ],
+   "tools": [
+    "huashu-design"
+   ]
+  },
+  "music": {
+   "en": "Music",
+   "zh-TW": "音樂",
+   "domains": [
+    "music"
+   ],
+   "tools": []
+  },
+  "music.text-to-music": {
+   "en": "Text / prompt to music",
+   "zh-TW": "文字生成音樂",
+   "domains": [
+    "music"
+   ],
+   "tools": [
+    "ace-step-1-5",
+    "audiocraft",
+    "stable-audio-tools"
+   ]
+  },
+  "music.song": {
+   "en": "Full songs with vocals (lyrics → song)",
+   "zh-TW": "含人聲完整歌曲（歌詞生歌）",
+   "domains": [
+    "music"
+   ],
+   "tools": [
+    "ace-step-1-5",
+    "yue",
+    "ace-step",
+    "heartlib",
+    "yue2-studio",
+    "diffrhythm",
+    "claude-ai-music-skills",
+    "songgeneration-studio",
+    "suno-toolkits"
+   ]
+  },
+  "music.singing": {
+   "en": "Singing voice synthesis",
+   "zh-TW": "歌聲合成",
+   "domains": [
+    "music"
+   ],
+   "tools": [
+    "soulx-singer"
+   ]
+  },
+  "music.realtime": {
+   "en": "Real-time / interactive generation",
+   "zh-TW": "即時互動生成",
+   "domains": [
+    "music"
+   ],
+   "tools": [
+    "magenta-realtime"
+   ]
+  },
+  "music.symbolic": {
+   "en": "Symbolic / MIDI generation",
+   "zh-TW": "MIDI／符號音樂生成",
+   "domains": [
+    "music"
+   ],
+   "tools": []
+  },
+  "music.transcription": {
+   "en": "Audio → MIDI transcription",
+   "zh-TW": "音訊轉 MIDI（扒譜）",
+   "domains": [
+    "music"
+   ],
+   "tools": [
+    "basic-pitch"
+   ]
+  },
+  "music.analysis": {
+   "en": "Music captioning / structure analysis",
+   "zh-TW": "音樂描述與結構分析",
+   "domains": [
+    "music"
+   ],
+   "tools": []
+  },
+  "music.toolkit": {
+   "en": "Training / research toolkits",
+   "zh-TW": "訓練與研究工具包",
+   "domains": [
+    "music"
+   ],
+   "tools": [
+    "audiocraft",
+    "stable-audio-tools",
+    "unified-audio",
+    "audio-omni"
+   ]
+  },
+  "music.train": {
+   "en": "Fine-tuning / training scripts",
+   "zh-TW": "微調與訓練腳本",
+   "domains": [
+    "music"
+   ],
+   "tools": []
+  },
+  "music.mastering": {
+   "en": "Mixing / mastering",
+   "zh-TW": "混音與母帶",
+   "domains": [
+    "music"
+   ],
+   "tools": [
+    "matchering"
+   ]
+  },
+  "music.render": {
+   "en": "Programmatic DAW / offline render",
+   "zh-TW": "程式化 DAW／離線算圖",
+   "domains": [
+    "music"
+   ],
+   "tools": [
+    "dawdreamer"
+   ]
+  },
+  "music.midi-io": {
+   "en": "MIDI file & realtime I/O",
+   "zh-TW": "MIDI 檔案與即時 I/O",
+   "domains": [
+    "music"
+   ],
+   "tools": [
+    "mido",
+    "python-midi",
+    "pretty-midi"
+   ]
+  },
+  "image": {
+   "en": "Image",
+   "zh-TW": "影像",
+   "domains": [
+    "image"
+   ],
+   "tools": []
+  },
+  "image.ui": {
+   "en": "Generation UIs / apps",
+   "zh-TW": "生成介面／App",
+   "domains": [
+    "image"
+   ],
+   "tools": [
+    "sd-webui-a1111",
+    "fooocus",
+    "invokeai",
+    "sd-webui-forge",
+    "swarmui"
+   ]
+  },
+  "image.gen": {
+   "en": "Image generation models & libraries",
+   "zh-TW": "圖片生成模型與函式庫",
+   "domains": [
+    "image"
+   ],
+   "tools": [
+    "comfyui",
+    "diffusers",
+    "stability-generative-models",
+    "flux",
+    "awesome-nano-banana-pro-prompts",
+    "qwen-image",
+    "gpt-image2-skill",
+    "moss-image",
+    "illo-skill"
+   ]
+  },
+  "image.control": {
+   "en": "Control / conditioning (pose",
+   "zh-TW": "控制條件（姿勢、深度、參考圖）",
+   "domains": [
+    "image"
+   ],
+   "tools": [
+    "controlnet",
+    "ip-adapter",
+    "diffusers"
+   ]
+  },
+  "image.edit": {
+   "en": "Instruction / inpaint editing",
+   "zh-TW": "指令編修／局部重繪",
+   "domains": [
+    "image"
+   ],
+   "tools": [
+    "photocraft",
+    "hivisionidphotos",
+    "openphotoagent",
+    "diffusers",
+    "qwen-image",
+    "invokeai"
+   ]
+  },
+  "image.train": {
+   "en": "LoRA / fine-tuning",
+   "zh-TW": "LoRA／微調訓練",
+   "domains": [
+    "image"
+   ],
+   "tools": [
+    "ostris-ai-toolkit",
+    "kohya-sd-scripts"
+   ]
+  },
+  "voice": {
+   "en": "Voice",
+   "zh-TW": "聲音",
+   "domains": [
+    "voice"
+   ],
+   "tools": []
+  },
+  "voice.tts": {
+   "en": "Text-to-speech",
+   "zh-TW": "語音合成（TTS）",
+   "domains": [
+    "voice"
+   ],
+   "tools": [
+    "videolingo",
+    "gpt-sovits",
+    "vibevoice",
+    "dia",
+    "voicestudio",
+    "voxcpm",
+    "chattts",
+    "bark",
+    "fish-speech",
+    "chatterbox",
+    "index-tts",
+    "cosyvoice",
+    "f5-tts",
+    "kokoro",
+    "higgs-audio",
+    "piper",
+    "neutts",
+    "realtimetts",
+    "vieneu-tts",
+    "yovoice",
+    "coqui-tts",
+    "breeze-tts",
+    "breeze-tts-zhtw"
+   ]
+  },
+  "voice.clone": {
+   "en": "Zero/few-shot voice cloning",
+   "zh-TW": "聲音複製",
+   "domains": [
+    "voice"
+   ],
+   "tools": [
+    "gpt-sovits",
+    "openvoice",
+    "omnivoice",
+    "fish-speech",
+    "chatterbox",
+    "index-tts",
+    "cosyvoice",
+    "f5-tts",
+    "coqui-tts"
+   ]
+  },
+  "voice.conversion": {
+   "en": "Voice conversion (speech/singing)",
+   "zh-TW": "變聲（說話／歌聲）",
+   "domains": [
+    "voice"
+   ],
+   "tools": [
+    "rvc-webui",
+    "applio"
+   ]
+  },
+  "voice.dialogue": {
+   "en": "Multi-speaker dialogue / podcast",
+   "zh-TW": "多人對話／Podcast",
+   "domains": [
+    "voice"
+   ],
+   "tools": [
+    "vibevoice",
+    "dia",
+    "chattts"
+   ]
+  },
+  "voice.agent": {
+   "en": "Real-time voice agents",
+   "zh-TW": "即時語音 agent",
+   "domains": [
+    "voice"
+   ],
+   "tools": [
+    "livekit-agents",
+    "ten-framework",
+    "qwen-audio-agent",
+    "parlor"
+   ]
+  },
+  "audio.spatial": {
+   "en": "Spatial / binaural audio",
+   "zh-TW": "空間／雙耳音訊",
+   "domains": [
+    "voice"
+   ],
+   "tools": []
+  },
+  "agent": {
+   "en": "Agents",
+   "zh-TW": "Agent 本體",
+   "domains": [
+    "agents"
+   ],
+   "tools": []
+  },
+  "agent.coding": {
+   "en": "Coding agents",
+   "zh-TW": "寫程式的 agent",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "opencode",
+    "codex",
+    "openhands",
+    "openinterpreter",
+    "continue",
+    "prime-agent",
+    "dyad",
+    "opencomputer"
+   ]
+  },
+  "agent.personal": {
+   "en": "Personal / always-on assistants",
+   "zh-TW": "個人／常駐助理",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "openclaw",
+    "hermes-agent",
+    "odysseus",
+    "airi",
+    "nanobot",
+    "openwork",
+    "nullclaw",
+    "openexecutive",
+    "agentes-chat"
+   ]
+  },
+  "agent.framework": {
+   "en": "Harnesses & agent frameworks",
+   "zh-TW": "Harness 與 agent 框架",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "ecc",
+    "deepseek-harness",
+    "pi",
+    "ruflo",
+    "metagpt",
+    "openfang",
+    "openharness",
+    "omnigent",
+    "ouroboros",
+    "docker-agent",
+    "agentverse-os",
+    "single-agent-loop-kit"
+   ]
+  },
+  "agent.orchestration": {
+   "en": "Multi-agent orchestration & control apps",
+   "zh-TW": "多 agent 協作與控制台",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "cc-switch",
+    "orca",
+    "paperclip",
+    "t3code",
+    "oh-my-openagent",
+    "multica",
+    "oh-my-claudecode",
+    "aionui",
+    "happy",
+    "agent-orchestrator",
+    "firstmate",
+    "openrig",
+    "claude-squad",
+    "codeg",
+    "openclaw-control-center",
+    "tmux-claude-hatch",
+    "claude-sessions"
+   ]
+  },
+  "agent.workflow": {
+   "en": "Loops & workflows",
+   "zh-TW": "迴圈與工作流程",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "gsd-core",
+    "loopx",
+    "loopy",
+    "claude-code-transcripts",
+    "looper",
+    "flywheel"
+   ]
+  },
+  "agent.skills": {
+   "en": "Skill packs & rules files",
+   "zh-TW": "Skill 包與規則檔",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "superpowers",
+    "andrej-karpathy-skills",
+    "ponytail",
+    "gstack",
+    "caveman",
+    "agent-skills",
+    "awesome-cursorrules",
+    "pm-skills",
+    "agents-md",
+    "skills",
+    "agent-skills-for-context-engineering",
+    "slavingia-skills",
+    "agent-master-skills",
+    "autoskill"
+   ]
+  },
+  "agent.research": {
+   "en": "Deep-research agents",
+   "zh-TW": "深度研究 agent",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "deepresearch",
+    "autoresearchclaw",
+    "omni-research"
+   ]
+  },
+  "infra": {
+   "en": "Agent infrastructure",
+   "zh-TW": "Agent 基礎設施",
+   "domains": [
+    "agents"
+   ],
+   "tools": []
+  },
+  "infra.computer-use": {
+   "en": "Computer",
+   "zh-TW": "操作電腦／桌面／手機",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "cli-anything",
+    "agent-desktop",
+    "omniget",
+    "computer",
+    "phone-harness",
+    "sim-use",
+    "macos-harness"
+   ]
+  },
+  "infra.browser": {
+   "en": "Browser use",
+   "zh-TW": "操作瀏覽器",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "jev-ultrafast",
+    "dev-browser",
+    "browser-agent"
+   ]
+  },
+  "infra.memory": {
+   "en": "Memory",
+   "zh-TW": "記憶",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "claude-mem",
+    "mem0",
+    "openviking",
+    "agentmemory",
+    "memori",
+    "ai-memory",
+    "honcho",
+    "mirix"
+   ]
+  },
+  "infra.context": {
+   "en": "Code & context search",
+   "zh-TW": "程式碼與脈絡搜尋",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "codegraph",
+    "mgrep",
+    "octocode"
+   ]
+  },
+  "infra.sandbox": {
+   "en": "Sandboxes & isolation",
+   "zh-TW": "沙盒與隔離",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "nemoclaw",
+    "sandbox-runtime"
+   ]
+  },
+  "infra.eval": {
+   "en": "Evals",
+   "zh-TW": "評測、可觀測性與訓練",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "langfuse",
+    "promptfoo",
+    "agent-lightning",
+    "commerceagentbench",
+    "awesome-evals"
+   ]
+  },
+  "infra.protocol": {
+   "en": "Protocols (AG-UI",
+   "zh-TW": "通訊協定（AG-UI、ACP）",
+   "domains": [
+    "agents"
+   ],
+   "tools": [
+    "ag-ui",
+    "acpx"
+   ]
+  },
+  "infra.model-proxy": {
+   "en": "Model proxies (run agents on any model)",
+   "zh-TW": "模型代理（換模型跑 agent）",
+   "domains": [
+    "agents"
+   ],
+   "tools": []
+  },
+  "daw": {
+   "en": "DAWs & editors",
+   "zh-TW": "DAW 與音訊編輯器",
+   "domains": [
+    "audio-dev"
+   ],
+   "tools": []
+  },
+  "daw.app": {
+   "en": "DAWs / trackers",
+   "zh-TW": "DAW／音軌編曲軟體",
+   "domains": [
+    "audio-dev"
+   ],
+   "tools": [
+    "lmms",
+    "soundcraft",
+    "opendaw",
+    "radium"
+   ]
+  },
+  "daw.editor": {
+   "en": "Audio editors & waveform UIs",
+   "zh-TW": "音訊編輯器與波形介面",
+   "domains": [
+    "audio-dev"
+   ],
+   "tools": [
+    "waveform-playlist"
+   ]
+  },
+  "dsp": {
+   "en": "DSP",
+   "zh-TW": "數位訊號處理",
+   "domains": [
+    "audio-dev"
+   ],
+   "tools": []
+  },
+  "dsp.effects": {
+   "en": "Effects (EQ",
+   "zh-TW": "效果器（EQ、濾波、動態）",
+   "domains": [
+    "audio-dev"
+   ],
+   "tools": [
+    "tuna"
+   ]
+  },
+  "dsp.synthesis": {
+   "en": "Synthesis & music theory",
+   "zh-TW": "合成器與樂理",
+   "domains": [
+    "audio-dev"
+   ],
+   "tools": []
+  },
+  "plugin": {
+   "en": "Plugin development",
+   "zh-TW": "外掛開發",
+   "domains": [
+    "audio-dev"
+   ],
+   "tools": []
+  },
+  "plugin.framework": {
+   "en": "Plugin frameworks",
+   "zh-TW": "外掛框架、範本與測試（JUCE、AAP）",
+   "domains": [
+    "audio-dev"
+   ],
+   "tools": [
+    "pamplejuce"
+   ]
+  },
+  "audio.networking": {
+   "en": "Audio over network / routing",
+   "zh-TW": "網路音訊與路由",
+   "domains": [
+    "audio-dev"
+   ],
+   "tools": []
+  }
+ }
+}

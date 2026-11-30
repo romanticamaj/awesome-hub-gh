@@ -1,0 +1,15 @@
+name: "Outdated / broken tool · 回報過時工具"
+description: A listed tool is archived, superseded, broken or misdescribed.
+labels: [lifecycle]
+body:
+  - type: input
+    id: id
+    attributes: {label: "Tool id / 工具 id", placeholder: "wan2-1"}
+    validations: {required: true}
+  - type: dropdown
+    id: problem
+    attributes: {label: "Problem / 問題", options: [video, motion, music, image, voice, agents, audio-dev]}
+  - type: textarea
+    id: evidence
+    attributes: {label: "Evidence (links) / 證據"}
+    validations: {required: true}

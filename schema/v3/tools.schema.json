@@ -1,0 +1,549 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/romanticamaj/awesome-hub-gh/blob/main/schema/v3/tools.schema.json",
+ "title": "awesome-hub tool list v3",
+ "type": "object",
+ "required": [
+  "schema",
+  "tools"
+ ],
+ "properties": {
+  "schema": {
+   "const": "awesome-hub/tool@v3"
+  },
+  "domain": {
+   "type": "string"
+  },
+  "tools": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/tool"
+   }
+  }
+ },
+ "$defs": {
+  "tool": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "id",
+    "name",
+    "kind",
+    "source",
+    "summary",
+    "tasks",
+    "interfaces",
+    "license",
+    "lifecycle",
+    "curation"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "name": {
+     "type": "string"
+    },
+    "kind": {
+     "enum": [
+      "app",
+      "cli",
+      "library",
+      "framework",
+      "model",
+      "agent-skill",
+      "mcp-server",
+      "plugin",
+      "style-pack",
+      "starter-template",
+      "collection"
+     ]
+    },
+    "source": {
+     "type": "object",
+     "additionalProperties": false,
+     "minProperties": 1,
+     "properties": {
+      "repo": {
+       "type": "string",
+       "pattern": "^https://github\\.com/[^/]+/[^/]+$"
+      },
+      "subpath": {
+       "type": "string"
+      },
+      "homepage": {
+       "type": "string",
+       "pattern": "^https?://"
+      },
+      "huggingface": {
+       "type": "string",
+       "pattern": "^https://huggingface\\.co/"
+      },
+      "canonical": {
+       "type": "string"
+      }
+     },
+     "anyOf": [
+      {
+       "required": [
+        "repo"
+       ]
+      },
+      {
+       "required": [
+        "homepage"
+       ]
+      },
+      {
+       "required": [
+        "huggingface"
+       ]
+      }
+     ]
+    },
+    "summary": {
+     "type": "object",
+     "properties": {
+      "en": {
+       "type": "string"
+      },
+      "zh-TW": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false,
+     "required": [
+      "en",
+      "zh-TW"
+     ]
+    },
+    "tasks": {
+     "type": "array",
+     "minItems": 1,
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)?$"
+     }
+    },
+    "stages": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "io": {
+     "type": "object",
+     "properties": {
+      "input": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "output": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "interfaces": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "enum": [
+       "cli",
+       "library",
+       "http-api",
+       "web-app",
+       "desktop-app",
+       "node-graph",
+       "mcp",
+       "agent-skill",
+       "plugin",
+       "blender-addon",
+       "template",
+       "prompt-library",
+       "example",
+       "list"
+      ]
+     }
+    },
+    "runs_in": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "hardware": {
+     "type": "object",
+     "properties": {
+      "gpu": {
+       "enum": [
+        "none",
+        "optional",
+        "required"
+       ]
+      },
+      "min_vram_gb": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "note": {
+       "type": "string"
+      }
+     }
+    },
+    "license": {
+     "type": "object",
+     "required": [
+      "class",
+      "commercial_use"
+     ],
+     "properties": {
+      "spdx": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "name": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "class": {
+       "enum": [
+        "permissive",
+        "copyleft",
+        "source-available",
+        "proprietary-free",
+        "model-license",
+        "public-domain",
+        "mixed",
+        "unknown"
+       ]
+      },
+      "commercial_use": {
+       "enum": [
+        "yes",
+        "conditional",
+        "no",
+        "unknown"
+       ]
+      },
+      "note": {
+       "type": "string"
+      }
+     }
+    },
+    "agent": {
+     "type": "object",
+     "properties": {
+      "skills": {
+       "type": "boolean"
+      },
+      "mcp": {
+       "type": "boolean"
+      },
+      "plugin_manifests": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "agent_docs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "companion": {
+       "type": "string"
+      }
+     }
+    },
+    "relations": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "type",
+       "target"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "type": {
+        "enum": [
+         "companion-skill",
+         "skill-for",
+         "requires",
+         "built-on",
+         "derived-from",
+         "hosts",
+         "alternative",
+         "superseded-by"
+        ]
+       },
+       "target": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "install": {
+     "type": "string"
+    },
+    "usage": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "interface",
+       "cmd"
+      ],
+      "properties": {
+       "interface": {
+        "type": "string"
+       },
+       "cmd": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "docs_languages": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "github": {
+     "type": "object",
+     "properties": {
+      "stars": {
+       "type": "integer"
+      },
+      "last_push": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "created_at": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "latest_release": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "archived": {
+       "type": "boolean"
+      },
+      "missing": {
+       "type": "boolean"
+      },
+      "moved_to": {
+       "type": "string"
+      },
+      "language": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "license_detected": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "description": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    },
+    "lifecycle": {
+     "type": "object",
+     "required": [
+      "status",
+      "since"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "status": {
+       "enum": [
+        "candidate",
+        "listed",
+        "watch",
+        "deprecated",
+        "removed",
+        "rejected"
+       ]
+      },
+      "since": {
+       "type": "string"
+      },
+      "flags": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "history": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "date",
+         "to",
+         "by"
+        ],
+        "properties": {
+         "date": {
+          "type": "string"
+         },
+         "from": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "to": {
+          "type": "string"
+         },
+         "by": {
+          "type": "string"
+         },
+         "reason": {
+          "type": "string"
+         },
+         "ref": {
+          "type": "string"
+         }
+        }
+       }
+      }
+     }
+    },
+    "curation": {
+     "type": "object",
+     "required": [
+      "sources",
+      "verified_on"
+     ],
+     "properties": {
+      "sources": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "type": "object",
+        "properties": {
+         "url": {
+          "type": "string"
+         },
+         "author": {
+          "type": "string"
+         },
+         "date": {
+          "type": "string"
+         },
+         "claim": {
+          "type": "string"
+         },
+         "evidence": {
+          "type": "string"
+         }
+        },
+        "anyOf": [
+         {
+          "required": [
+           "url"
+          ]
+         },
+         {
+          "required": [
+           "author"
+          ]
+         }
+        ]
+       }
+      },
+      "verified_on": {
+       "type": "string"
+      },
+      "workflows": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "editorial": {
+       "type": "object",
+       "properties": {
+        "verdict": {
+         "enum": [
+          "official",
+          "differentiated",
+          "borderline"
+         ]
+        },
+        "bars": {
+         "type": "array",
+         "items": {
+          "enum": [
+           "official",
+           "live-data",
+           "enforcement",
+           "depth"
+          ]
+         }
+        },
+        "note": {
+         "type": "string"
+        }
+       }
+      },
+      "score": {
+       "type": "object",
+       "properties": {
+        "total": {
+         "type": "integer"
+        },
+        "breakdown": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    },
+    "notes": {
+     "type": "object",
+     "properties": {
+      "en": {
+       "type": "string"
+      },
+      "zh-TW": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    }
+   }
+  }
+ }
+}
