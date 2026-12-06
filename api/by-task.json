@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "tasks": {
   "plan": {
    "en": "Planning",
@@ -515,6 +515,7 @@
     "anthropic-frontend-design",
     "ui-ux-pro-max-skill",
     "make-interfaces-feel-better",
+    "ibelick-skills",
     "styleseed",
     "impeccable",
     "taste-skill"
@@ -529,6 +530,7 @@
    ],
    "tools": [
     "lottiefiles-motion-design-skill",
+    "ibelick-skills",
     "design-motion-principles"
    ]
   },
@@ -639,7 +641,9 @@
    "tools": [
     "moneyprinterturbo",
     "openmontage",
-    "brag"
+    "brag",
+    "ibelick-filming-software",
+    "ibelick-session-reels"
    ]
   },
   "pipeline.film": {
@@ -751,6 +755,7 @@
    ],
    "tools": [
     "ui-ux-pro-max-skill",
+    "ibelick-skills",
     "nothing-design-skill",
     "material-3-skill",
     "naksha-studio",
@@ -769,6 +774,7 @@
     "motion"
    ],
    "tools": [
+    "ibelick-skills",
     "ux-ui-agent-skills",
     "design-system-ops",
     "design-tokens-skill"
@@ -793,6 +799,7 @@
     "motion"
    ],
    "tools": [
+    "ibelick-skills",
     "huashu-design"
    ]
   },

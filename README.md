@@ -2,20 +2,20 @@
 
 # 🗺️ Awesome Hub GH — Gary Hsieh's awesome lists for open-source AI tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![lists](https://img.shields.io/badge/lists-7-purple) ![tools](https://img.shields.io/badge/tools-316-blue) ![data](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--11--30-green)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![lists](https://img.shields.io/badge/lists-7-purple) ![tools](https://img.shields.io/badge/tools-319-blue) ![data](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green)
 
 [繁體中文](README.zh-TW.md)
 
 </div>
 
-**316 curated open-source tools across 7 awesome lists** — video editing & AI video generation, UI motion skills, music generation, image generation, voice / TTS, AI agents and audio development. Every list is **task-indexed** ("I want to… → which repo"), **bilingual (English / 繁體中文)** and **machine-readable JSON** so AI agents can pick tools without scraping.
+**319 curated open-source tools across 7 awesome lists** — video editing & AI video generation, UI motion skills, music generation, image generation, voice / TTS, AI agents and audio development. Every list is **task-indexed** ("I want to… → which repo"), **bilingual (English / 繁體中文)** and **machine-readable JSON** so AI agents can pick tools without scraping.
 
 This repo is the **index** of the family. Each list lives in its own repo — click through:
 
 | List | What's inside | Tools | Top picks | Repo |
 |---|---|--:|---|---|
-| 🎬 **[Video & Animation](https://github.com/romanticamaj/awesome-video-toolkit#readme)** | Pick a task, find the right open-source video / animation tool. | 95 | [yt-dlp](https://github.com/yt-dlp/yt-dlp), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [`awesome-video-toolkit`](https://github.com/romanticamaj/awesome-video-toolkit) |
-| 🌀 **[UI Motion & Design Skills](https://github.com/romanticamaj/awesome-ui-motion-skills#readme)** | The deep, opinionated index of agent skills for motion, animation and UI design. | 54 | [Frontend Design (Anthropic)](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | [`awesome-ui-motion-skills`](https://github.com/romanticamaj/awesome-ui-motion-skills) |
+| 🎬 **[Video & Animation](https://github.com/romanticamaj/awesome-video-toolkit#readme)** | Pick a task, find the right open-source video / animation tool. | 97 | [yt-dlp](https://github.com/yt-dlp/yt-dlp), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [`awesome-video-toolkit`](https://github.com/romanticamaj/awesome-video-toolkit) |
+| 🌀 **[UI Motion & Design Skills](https://github.com/romanticamaj/awesome-ui-motion-skills#readme)** | The deep, opinionated index of agent skills for motion, animation and UI design. | 55 | [Frontend Design (Anthropic)](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | [`awesome-ui-motion-skills`](https://github.com/romanticamaj/awesome-ui-motion-skills) |
 | 🎵 **[Music Generation](https://github.com/romanticamaj/awesome-music-gen-toolkit#readme)** | Open-source tools to generate, separate and transcribe music. | 24 | [Bark](https://github.com/suno-ai/bark), [Spleeter](https://github.com/deezer/spleeter), [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) | [`awesome-music-gen-toolkit`](https://github.com/romanticamaj/awesome-music-gen-toolkit) |
 | 🖼️ **[Image Generation](https://github.com/romanticamaj/awesome-image-gen-toolkit#readme)** | Open-source image generation, editing and training tools. | 24 | [Stable Diffusion WebUI (A1111)](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [photocraft](https://github.com/storytold/photocraft) | [`awesome-image-gen-toolkit`](https://github.com/romanticamaj/awesome-image-gen-toolkit) |
 | 🎙️ **[Voice / TTS / Audio control](https://github.com/romanticamaj/awesome-voice-toolkit#readme)** | Open-source TTS, voice cloning, conversion, ASR and speech enhancement. | 47 | [VoiceStudio](https://github.com/debpalash/VoiceStudio), [Whisper](https://github.com/openai/whisper), [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | [`awesome-voice-toolkit`](https://github.com/romanticamaj/awesome-voice-toolkit) |
@@ -66,4 +66,4 @@ Open a [**New tool** issue](../../issues/new?template=new-tool.yml) here and pic
 
 All list data and text: [CC0-1.0](LICENSE) (public domain). Every listed project keeps its own license.
 
-<sub>Maintained by Gary Hsieh ([@romanticamaj](https://github.com/romanticamaj)). Generated on 2026-11-30; do not edit by hand.</sub>
+<sub>Maintained by Gary Hsieh ([@romanticamaj](https://github.com/romanticamaj)). Generated on 2026-12-07; do not edit by hand.</sub>

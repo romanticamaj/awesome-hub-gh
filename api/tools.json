@@ -1,6 +1,6 @@
 {
  "schema": "awesome-hub/tool@v3",
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "lists": [
   {
    "id": "video",
@@ -9,7 +9,7 @@
     "en": "Video & Animation",
     "zh-TW": "影片與動畫"
    },
-   "tools": 95
+   "tools": 97
   },
   {
    "id": "motion",
@@ -18,7 +18,7 @@
     "en": "UI Motion & Design Skills",
     "zh-TW": "UI 動態與設計 Skill"
    },
-   "tools": 54
+   "tools": 55
   },
   {
    "id": "music",
@@ -6730,6 +6730,186 @@
    "url": "https://github.com/latent-spaces/brag"
   },
   {
+   "id": "ibelick-filming-software",
+   "name": "filming-software (ibelick)",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/ibelick/skills",
+    "subpath": "skills/filming-software",
+    "homepage": "https://www.ui-skills.com/skills/ibelick/filming-software"
+   },
+   "summary": {
+    "en": "Shoot a product film of a website or app: camera moves, hard cuts, frame-by-frame render to MP4. Supports 9:16 / 15–30 s social clips as well as 1080p launch films. Uses photographing-software and device-frames from the same pack; needs a headless Chrome and ffmpeg.",
+    "zh-TW": "把網站或 App 拍成產品影片：運鏡、硬切，逐格算成 MP4。支援 9:16、15–30 秒短影音，也能出 1080p 發表片。會搭配同一合集的 photographing-software 與 device-frames；需要無頭 Chrome 和 ffmpeg。"
+   },
+   "tasks": [
+    "pipeline.short-form"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "relations": [
+    {
+     "type": "built-on",
+     "target": "ibelick-skills"
+    }
+   ],
+   "install": "npx skills add ibelick/skills -s filming-software",
+   "github": {
+    "stars": 1659,
+    "last_push": "2026-12-04",
+    "created_at": "2026-11-30",
+    "latest_release": null,
+    "archived": false,
+    "language": "Markdown",
+    "license_detected": "MIT",
+    "description": "Making things with agents."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-07",
+    "history": [
+     {
+      "date": "2026-12-07",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded the repo and approved listing (t12u / t13u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ibelick/skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-07",
+      "evidence": "Gary forwarded https://github.com/ibelick/skills (t12u) and approved listing the pack plus filming-software and session-reels (t13u)."
+     }
+    ],
+    "verified_on": "2026-12-07",
+    "editorial": {
+     "verdict": "differentiated",
+     "note": "Editorial pick: 14 UI and product-film agent skills by ibelick (motion-primitives)."
+    }
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/ibelick/skills/tree/HEAD/skills/filming-software"
+  },
+  {
+   "id": "ibelick-session-reels",
+   "name": "session-reels (ibelick)",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/ibelick/skills",
+    "subpath": "skills/session-reels",
+    "homepage": "https://www.ui-skills.com/skills/ibelick/session-reels"
+   },
+   "summary": {
+    "en": "Turn past coding-agent sessions into a swipeable feed of short reels (one session = one reel) and export any of them as MP4. Needs Node 22.18+ (or 23.6+), Chrome and ffmpeg. Local only — transcripts stay on the machine.",
+    "zh-TW": "把過去的寫程式 agent 對話變成可滑動的短片牆（一次 session 一支），並可匯出 MP4。需要 Node 22.18+（或 23.6+）、Chrome 和 ffmpeg。全程本機，逐字稿不會上傳。"
+   },
+   "tasks": [
+    "pipeline.short-form"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "relations": [
+    {
+     "type": "built-on",
+     "target": "ibelick-skills"
+    }
+   ],
+   "install": "npx skills add ibelick/skills -s session-reels",
+   "github": {
+    "stars": 1659,
+    "last_push": "2026-12-04",
+    "created_at": "2026-11-30",
+    "latest_release": null,
+    "archived": false,
+    "language": "Markdown",
+    "license_detected": "MIT",
+    "description": "Making things with agents."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-07",
+    "history": [
+     {
+      "date": "2026-12-07",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded the repo and approved listing (t12u / t13u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ibelick/skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-07",
+      "evidence": "Gary forwarded https://github.com/ibelick/skills (t12u) and approved listing the pack plus filming-software and session-reels (t13u)."
+     }
+    ],
+    "verified_on": "2026-12-07",
+    "editorial": {
+     "verdict": "differentiated",
+     "note": "Editorial pick: 14 UI and product-film agent skills by ibelick (motion-primitives)."
+    }
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/ibelick/skills/tree/HEAD/skills/session-reels"
+  },
+  {
    "id": "excalidraw",
    "name": "Excalidraw",
    "kind": "app",
@@ -8097,6 +8277,112 @@
    "url": "https://github.com/jakubkrehel/make-interfaces-feel-better"
   },
   {
+   "id": "ibelick-skills",
+   "name": "ibelick/skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/ibelick/skills",
+    "homepage": "https://www.ui-skills.com/skills/ibelick"
+   },
+   "summary": {
+    "en": "A 14-skill pack for coding agents: extract a site's taste, film and photograph software, device frames, canvases, design tokens, UI clean-up, accessibility, and animation-jank fixes. Install with `npx skills add ibelick/skills`.",
+    "zh-TW": "給寫程式 agent 的 14 個 skill 合集：從網站抽出品味、把軟體拍成產品影片或照片、裝置外框、畫布比較、設計 token、介面清理、無障礙與動畫卡頓修復。用 `npx skills add ibelick/skills` 安裝。"
+   },
+   "tasks": [
+    "design.anti-slop",
+    "design.motion-principles",
+    "ui.prototyping",
+    "ui.design-system",
+    "ui.tokens"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex",
+    "cursor"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude"
+    ]
+   },
+   "relations": [
+    {
+     "type": "hosts",
+     "target": "ibelick-filming-software"
+    },
+    {
+     "type": "hosts",
+     "target": "ibelick-session-reels"
+    },
+    {
+     "type": "alternative",
+     "target": "taste-skill"
+    }
+   ],
+   "install": "npx skills add ibelick/skills",
+   "github": {
+    "stars": 1659,
+    "last_push": "2026-12-04",
+    "created_at": "2026-11-30",
+    "latest_release": null,
+    "archived": false,
+    "language": "Markdown",
+    "license_detected": "MIT",
+    "description": "Making things with agents."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-07",
+    "history": [
+     {
+      "date": "2026-12-07",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary forwarded the repo and approved listing (t12u / t13u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ibelick/skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-07",
+      "evidence": "Gary forwarded https://github.com/ibelick/skills (t12u) and approved listing the pack plus filming-software and session-reels (t13u)."
+     }
+    ],
+    "verified_on": "2026-12-07",
+    "editorial": {
+     "verdict": "differentiated",
+     "note": "Editorial pick: 14 UI and product-film agent skills by ibelick (motion-primitives)."
+    }
+   },
+   "notes": {
+    "en": "Skills in the pack: extract-taste, session-reels, filming-software, photographing-software, device-frames, create-canvas, component-canvas, create-design-md, improve-ui, ui-skills-root, baseline-ui, fixing-accessibility, fixing-metadata, fixing-motion-performance. filming-software and session-reels are also listed in the video list.",
+    "zh-TW": "合集內 skill：extract-taste、session-reels、filming-software、photographing-software、device-frames、create-canvas、component-canvas、create-design-md、improve-ui、ui-skills-root、baseline-ui、fixing-accessibility、fixing-metadata、fixing-motion-performance。filming-software 與 session-reels 另外收在影片清單。"
+   },
+   "home_domain": "motion",
+   "domains": [
+    "motion",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/ibelick/skills"
+  },
+  {
    "id": "styleseed",
    "name": "StyleSeed",
    "kind": "agent-skill",
@@ -8323,6 +8609,12 @@
    "notes": {
     "en": "Website only (HTTP 200); GitHub repo not verified."
    },
+   "relations": [
+    {
+     "type": "alternative",
+     "target": "ibelick-skills"
+    }
+   ],
    "home_domain": "motion",
    "domains": [
     "motion",
@@ -14098,7 +14390,7 @@
    "domains": [
     "image"
    ],
-   "health": "active",
+   "health": "stale",
    "agent_score": 0,
    "url": "https://github.com/lllyasviel/Fooocus"
   },
