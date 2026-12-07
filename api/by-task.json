@@ -756,6 +756,7 @@
    "tools": [
     "ui-ux-pro-max-skill",
     "ibelick-skills",
+    "generate-icons",
     "nothing-design-skill",
     "material-3-skill",
     "naksha-studio",
@@ -801,6 +802,16 @@
    "tools": [
     "ibelick-skills",
     "huashu-design"
+   ]
+  },
+  "design.icons": {
+   "en": "Icon libraries & icon design",
+   "zh-TW": "Icon 圖庫與 Icon 設計",
+   "domains": [
+    "motion"
+   ],
+   "tools": [
+    "generate-icons"
    ]
   },
   "music": {
