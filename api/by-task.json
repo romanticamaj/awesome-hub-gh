@@ -60,7 +60,8 @@
     "openchatcut",
     "agent-plugin",
     "ffmpeg",
-    "hyperframes"
+    "hyperframes",
+    "davinci-resolve-mcp"
    ]
   },
   "edit.reframe": {
@@ -80,7 +81,8 @@
     "video"
    ],
    "tools": [
-    "ai-youtube-shorts-generator"
+    "ai-youtube-shorts-generator",
+    "autoclip"
    ]
   },
   "captions": {
@@ -112,7 +114,11 @@
     "fun-asr",
     "fireredasr2s",
     "asr-crosscheck",
-    "haoji"
+    "haoji",
+    "blackbear-asr",
+    "listenmiao",
+    "hex-dictation",
+    "cicada"
    ]
   },
   "captions.word-timing": {
@@ -169,6 +175,7 @@
     "video-scoring",
     "audiocraft",
     "stable-audio-tools",
+    "audio-studio-mcp",
     "bark"
    ]
   },
@@ -189,7 +196,8 @@
    ],
    "tools": [
     "deepfilternet",
-    "openaudiofix"
+    "openaudiofix",
+    "inworld-voice-isolator"
    ]
   },
   "audio.loudness": {
@@ -245,7 +253,12 @@
     "openmontage",
     "hyperframes",
     "lemo-opuscar",
-    "mg-styles-15"
+    "mg-styles-15",
+    "huashu-motion",
+    "cinecode",
+    "claude-animated-shorts",
+    "claude-animation-skills",
+    "lumreels"
    ]
   },
   "motion.web-animation": {
@@ -267,7 +280,9 @@
     "motion-dev-animations-skill",
     "animate-skill",
     "css-animation-skill",
-    "transitions-dev"
+    "transitions-dev",
+    "reanimate",
+    "scrolltide-ai-studio-skill"
    ]
   },
   "motion.keyframe-editor": {
@@ -291,7 +306,8 @@
     "lottie-web",
     "pixel2motion",
     "claudedesignskills",
-    "diffusionstudio-lottie"
+    "diffusionstudio-lottie",
+    "line-art-animation"
    ]
   },
   "motion.hand-drawn": {
@@ -323,7 +339,8 @@
     "video"
    ],
    "tools": [
-    "motion-canvas"
+    "motion-canvas",
+    "explainer-video"
    ]
   },
   "motion.audio-reactive": {
@@ -370,7 +387,8 @@
    ],
    "tools": [
     "blender-mcp",
-    "blender-claymation-skill"
+    "blender-claymation-skill",
+    "blender-skills"
    ]
   },
   "3d.engine": {
@@ -404,7 +422,8 @@
     "hunyuanvideo",
     "ltx-video",
     "ltx-2",
-    "fastvideo"
+    "fastvideo",
+    "freevideo"
    ]
   },
   "gen.image-to-video": {
@@ -519,7 +538,8 @@
     "ibelick-skills",
     "styleseed",
     "impeccable",
-    "taste-skill"
+    "taste-skill",
+    "unprompted"
    ]
   },
   "design.motion-principles": {
@@ -532,7 +552,8 @@
    "tools": [
     "lottiefiles-motion-design-skill",
     "ibelick-skills",
-    "design-motion-principles"
+    "design-motion-principles",
+    "pixelfx"
    ]
   },
   "design.workspace": {
@@ -622,7 +643,8 @@
     "video"
    ],
    "tools": [
-    "pyscenedetect"
+    "pyscenedetect",
+    "clipy"
    ]
   },
   "pipeline": {
@@ -745,7 +767,8 @@
    ],
    "tools": [
     "shaders",
-    "paper-shaders"
+    "paper-shaders",
+    "pixelcore"
    ]
   },
   "ui.design-system": {
@@ -766,7 +789,8 @@
     "shadcn-claude-skill",
     "swiss-design-system",
     "ux-ui-agent-skills",
-    "design-system-ops"
+    "design-system-ops",
+    "stitch-skills"
    ]
   },
   "ui.tokens": {
@@ -812,7 +836,8 @@
     "motion"
    ],
    "tools": [
-    "generate-icons"
+    "generate-icons",
+    "icon-design"
    ]
   },
   "music": {
@@ -850,7 +875,9 @@
     "diffrhythm",
     "claude-ai-music-skills",
     "songgeneration-studio",
-    "suno-toolkits"
+    "suno-toolkits",
+    "ace-music-v1-flash",
+    "audio-studio-mcp"
    ]
   },
   "music.singing": {
@@ -870,7 +897,8 @@
     "music"
    ],
    "tools": [
-    "magenta-realtime"
+    "magenta-realtime",
+    "magenta-realtime-3"
    ]
   },
   "music.symbolic": {
@@ -879,7 +907,9 @@
    "domains": [
     "music"
    ],
-   "tools": []
+   "tools": [
+    "music-skill"
+   ]
   },
   "music.transcription": {
    "en": "Audio → MIDI transcription",
@@ -888,7 +918,8 @@
     "music"
    ],
    "tools": [
-    "basic-pitch"
+    "basic-pitch",
+    "dettato"
    ]
   },
   "music.analysis": {
@@ -989,7 +1020,9 @@
     "qwen-image",
     "gpt-image2-skill",
     "moss-image",
-    "illo-skill"
+    "illo-skill",
+    "sensenova-u1",
+    "flux-3-image-klein"
    ]
   },
   "image.control": {
@@ -1016,7 +1049,9 @@
     "openphotoagent",
     "diffusers",
     "qwen-image",
-    "invokeai"
+    "invokeai",
+    "unlimited-svg",
+    "flux-3-image-klein"
    ]
   },
   "image.train": {
@@ -1067,7 +1102,10 @@
     "yovoice",
     "coqui-tts",
     "breeze-tts",
-    "breeze-tts-zhtw"
+    "breeze-tts-zhtw",
+    "bluemagpie-tts-v2",
+    "audio-cpp",
+    "breeze-tts-2-cpp"
    ]
   },
   "voice.clone": {
@@ -1085,7 +1123,9 @@
     "index-tts",
     "cosyvoice",
     "f5-tts",
-    "coqui-tts"
+    "coqui-tts",
+    "audio-cpp",
+    "breeze-tts-2-cpp"
    ]
   },
   "voice.conversion": {
@@ -1121,7 +1161,9 @@
     "livekit-agents",
     "ten-framework",
     "qwen-audio-agent",
-    "parlor"
+    "parlor",
+    "amphionlive",
+    "haru"
    ]
   },
   "audio.spatial": {
@@ -1154,7 +1196,9 @@
     "continue",
     "prime-agent",
     "dyad",
-    "opencomputer"
+    "opencomputer",
+    "open-code-review",
+    "jcode"
    ]
   },
   "agent.personal": {
@@ -1219,7 +1263,9 @@
     "codeg",
     "openclaw-control-center",
     "tmux-claude-hatch",
-    "claude-sessions"
+    "claude-sessions",
+    "paseo",
+    "worktrunk"
    ]
   },
   "agent.workflow": {
@@ -1257,7 +1303,13 @@
     "agent-skills-for-context-engineering",
     "slavingia-skills",
     "agent-master-skills",
-    "autoskill"
+    "autoskill",
+    "planning-with-files",
+    "skillspector",
+    "cloudflare-security-audit-skill",
+    "skillshare",
+    "craft-anything",
+    "janestreet-agent-skills"
    ]
   },
   "agent.research": {
@@ -1269,7 +1321,8 @@
    "tools": [
     "deepresearch",
     "autoresearchclaw",
-    "omni-research"
+    "omni-research",
+    "last30days-skill"
    ]
   },
   "infra": {
@@ -1305,7 +1358,8 @@
    "tools": [
     "jev-ultrafast",
     "dev-browser",
-    "browser-agent"
+    "browser-agent",
+    "agent-browser"
    ]
   },
   "infra.memory": {
@@ -1322,7 +1376,8 @@
     "memori",
     "ai-memory",
     "honcho",
-    "mirix"
+    "mirix",
+    "hindsight"
    ]
   },
   "infra.context": {
@@ -1334,7 +1389,8 @@
    "tools": [
     "codegraph",
     "mgrep",
-    "octocode"
+    "octocode",
+    "tokeneconomizer"
    ]
   },
   "infra.sandbox": {
@@ -1345,7 +1401,8 @@
    ],
    "tools": [
     "nemoclaw",
-    "sandbox-runtime"
+    "sandbox-runtime",
+    "opensandbox"
    ]
   },
   "infra.eval": {
@@ -1399,7 +1456,8 @@
     "lmms",
     "soundcraft",
     "opendaw",
-    "radium"
+    "radium",
+    "devicedaw"
    ]
   },
   "daw.editor": {
@@ -1427,7 +1485,8 @@
     "audio-dev"
    ],
    "tools": [
-    "tuna"
+    "tuna",
+    "zllimiter"
    ]
   },
   "dsp.synthesis": {
@@ -1436,7 +1495,10 @@
    "domains": [
     "audio-dev"
    ],
-   "tools": []
+   "tools": [
+    "chimera-vocal-synth",
+    "walzer"
+   ]
   },
   "plugin": {
    "en": "Plugin development",
@@ -1453,7 +1515,8 @@
     "audio-dev"
    ],
    "tools": [
-    "pamplejuce"
+    "pamplejuce",
+    "dsp-for-vibecoders"
    ]
   },
   "audio.networking": {
