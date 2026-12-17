@@ -9,7 +9,7 @@
     "en": "Video & Animation",
     "zh-TW": "影片與動畫"
    },
-   "tools": 97
+   "tools": 98
   },
   {
    "id": "motion",
@@ -5084,6 +5084,100 @@
    "health": "active",
    "agent_score": 3,
    "url": "https://github.com/iart-ai/motion-skills"
+  },
+  {
+   "id": "cinetic",
+   "name": "Cinetic",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/Leonxlnx/cinetic"
+   },
+   "summary": {
+    "en": "Motion design skill for coding agents (v3): give it a brief for a launch film, feature demo, product update or explainer, and Cinetic Studio helps the agent write the script, animate original artwork, cut to music and sound effects, and check the export. Delivers the film plus editable source. Default 1920×1080 at 60 fps. Also ships the older Cinetic 2 Remotion kit for existing projects. Studio tools need Python 3.10+ and FFmpeg; the Remotion kit needs Node 22+ and ffmpeg 6+.",
+    "zh-TW": "給寫程式 agent 的動態設計 skill（v3）：給一份發表片、功能展示、產品更新或解說片的 brief，Cinetic Studio 會協助 agent 寫腳本、做原創動態、配合音樂與音效剪接，並檢查輸出。交付影片和可修改的原始碼，預設 1920×1080、60 fps。另附舊版 Cinetic 2 Remotion kit，給既有專案使用。Studio 工具需要 Python 3.10+ 與 FFmpeg；Remotion kit 需要 Node 22+ 與 ffmpeg 6+。"
+   },
+   "tasks": [
+    "motion.code-video"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "plugin"
+   ],
+   "runs_in": [
+    "claude-code",
+    "codex"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes",
+    "note": "The Studio sound catalog links to recordings under their own terms; check each recording's license and credits."
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false,
+    "plugin_manifests": [
+     "claude",
+     "codex"
+    ]
+   },
+   "relations": [
+    {
+     "type": "alternative",
+     "target": "video-shotcraft"
+    },
+    {
+     "type": "built-on",
+     "target": "remotion"
+    }
+   ],
+   "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+   "github": {
+    "stars": 2857,
+    "last_push": "2026-12-16",
+    "created_at": "2026-09-28",
+    "latest_release": "v3.0.0",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Gary sent the repo and asked to add it (t20u); same flow as ibelick/skills"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Gary sent https://github.com/Leonxlnx/cinetic (t20u) — \"這個可以更新進去\"."
+     }
+    ],
+    "verified_on": "2026-12-18",
+    "editorial": {
+     "verdict": "differentiated",
+     "note": "Editorial pick: motion-design skill that returns both the film and editable source; v3.0.0 released 2026-12-16."
+    }
+   },
+   "home_domain": "video",
+   "domains": [
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/Leonxlnx/cinetic"
   },
   {
    "id": "motion-canvas",
@@ -13680,7 +13774,7 @@
     "image",
     "video"
    ],
-   "health": "active",
+   "health": "stale",
    "agent_score": 1,
    "url": "https://github.com/Stability-AI/generative-models"
   },

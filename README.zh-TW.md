@@ -2,19 +2,19 @@
 
 # 🗺️ Awesome Hub GH — Gary Hsieh 的開源 AI 工具 awesome 清單總覽
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![lists](https://img.shields.io/badge/lists-7-purple) ![tools](https://img.shields.io/badge/tools-320-blue) ![data](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![lists](https://img.shields.io/badge/lists-7-purple) ![tools](https://img.shields.io/badge/tools-321-blue) ![data](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green)
 
 [English](README.md)
 
 </div>
 
-**7 份 awesome 清單、共 320 個精選開源工具**——影片剪輯與 AI 影片生成、UI 動態 skill、音樂生成、影像生成、語音／TTS、AI agent 與音訊開發。每份清單都**依任務索引**（「我想要…→該用哪個 repo」）、**中英雙語**，並提供**機器可讀的 JSON**，AI agent 不用爬網頁就能挑工具。
+**7 份 awesome 清單、共 321 個精選開源工具**——影片剪輯與 AI 影片生成、UI 動態 skill、音樂生成、影像生成、語音／TTS、AI agent 與音訊開發。每份清單都**依任務索引**（「我想要…→該用哪個 repo」）、**中英雙語**，並提供**機器可讀的 JSON**，AI agent 不用爬網頁就能挑工具。
 
 這個 repo 是整個系列的**入口**，每份清單都有自己的 repo，點進去看：
 
 | 清單 | 收錄內容 | 工具數 | 熱門 | Repo |
 |---|---|--:|---|---|
-| 🎬 **[影片與動畫](https://github.com/romanticamaj/awesome-video-toolkit#readme)** | 依任務找到對的開源影片／動畫工具 | 97 | [yt-dlp](https://github.com/yt-dlp/yt-dlp), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [`awesome-video-toolkit`](https://github.com/romanticamaj/awesome-video-toolkit) |
+| 🎬 **[影片與動畫](https://github.com/romanticamaj/awesome-video-toolkit#readme)** | 依任務找到對的開源影片／動畫工具 | 98 | [yt-dlp](https://github.com/yt-dlp/yt-dlp), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [`awesome-video-toolkit`](https://github.com/romanticamaj/awesome-video-toolkit) |
 | 🌀 **[UI 動態與設計 Skill](https://github.com/romanticamaj/awesome-ui-motion-skills#readme)** | 給 AI agent 的動態、動畫與 UI 設計 skill 精選索引 | 56 | [Frontend Design (Anthropic)](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | [`awesome-ui-motion-skills`](https://github.com/romanticamaj/awesome-ui-motion-skills) |
 | 🎵 **[音樂生成](https://github.com/romanticamaj/awesome-music-gen-toolkit#readme)** | 生成、分軌、扒譜的開源音樂工具 | 24 | [Bark](https://github.com/suno-ai/bark), [Spleeter](https://github.com/deezer/spleeter), [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) | [`awesome-music-gen-toolkit`](https://github.com/romanticamaj/awesome-music-gen-toolkit) |
 | 🖼️ **[影像生成](https://github.com/romanticamaj/awesome-image-gen-toolkit#readme)** | 開源的圖片生成、編修與訓練工具 | 24 | [Stable Diffusion WebUI (A1111)](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [photocraft](https://github.com/storytold/photocraft) | [`awesome-image-gen-toolkit`](https://github.com/romanticamaj/awesome-image-gen-toolkit) |
