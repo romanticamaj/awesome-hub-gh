@@ -797,8 +797,7 @@
     "cult-ui",
     "motion-primitives",
     "libraries-dev",
-    "animate-ui",
-    "aceternity-ui"
+    "animate-ui"
    ]
   },
   "ui.tokens": {
@@ -834,8 +833,7 @@
    ],
    "tools": [
     "ibelick-skills",
-    "huashu-design",
-    "skillry-skills"
+    "huashu-design"
    ]
   },
   "design.icons": {
