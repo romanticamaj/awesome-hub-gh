@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-23",
  "tasks": {
   "plan": {
    "en": "Planning",
@@ -768,7 +768,9 @@
    "tools": [
     "shaders",
     "paper-shaders",
-    "pixelcore"
+    "pixelcore",
+    "react-bits",
+    "libraries-dev"
    ]
   },
   "ui.design-system": {
@@ -790,7 +792,12 @@
     "swiss-design-system",
     "ux-ui-agent-skills",
     "design-system-ops",
-    "stitch-skills"
+    "stitch-skills",
+    "react-bits",
+    "cult-ui",
+    "motion-primitives",
+    "libraries-dev",
+    "animate-ui"
    ]
   },
   "ui.tokens": {
