@@ -539,7 +539,16 @@
     "styleseed",
     "impeccable",
     "taste-skill",
-    "unprompted"
+    "unprompted",
+    "unslop-anything",
+    "unslop-ui",
+    "superdesign-skill",
+    "genjutsu",
+    "redesign-skill",
+    "refactoring-ui-skill",
+    "emilkowalski-skills",
+    "swiftui-design-skill",
+    "mobile-taste-skill"
    ]
   },
   "design.motion-principles": {
@@ -553,7 +562,9 @@
     "lottiefiles-motion-design-skill",
     "ibelick-skills",
     "design-motion-principles",
-    "pixelfx"
+    "pixelfx",
+    "genjutsu",
+    "emilkowalski-skills"
    ]
   },
   "design.workspace": {
@@ -757,7 +768,11 @@
     "motion"
    ],
    "tools": [
-    "software-mansion-skills"
+    "software-mansion-skills",
+    "emilkowalski-skills",
+    "expo-skills",
+    "platform-design-skills",
+    "mobile-taste-skill"
    ]
   },
   "ui.shaders": {
@@ -800,7 +815,17 @@
     "libraries-dev",
     "animate-ui",
     "aceternity-ui",
-    "skillry"
+    "skillry",
+    "superdesign-skill",
+    "ai-design-skills",
+    "interface-design",
+    "dashboard-design-skill",
+    "craft",
+    "dembrandt-skills",
+    "expo-skills",
+    "mobile-app-ui-design",
+    "platform-design-skills",
+    "material-design-3-ui-skill"
    ]
   },
   "ui.tokens": {
@@ -813,7 +838,8 @@
     "ibelick-skills",
     "ux-ui-agent-skills",
     "design-system-ops",
-    "design-tokens-skill"
+    "design-tokens-skill",
+    "refactoring-ui-skill"
    ]
   },
   "ui.figma-handoff": {
@@ -825,7 +851,8 @@
    "tools": [
     "claude2figma",
     "claude-code-design-skills",
-    "figma-skill"
+    "figma-skill",
+    "ai-design-skills"
    ]
   },
   "ui.prototyping": {
@@ -836,7 +863,8 @@
    ],
    "tools": [
     "ibelick-skills",
-    "huashu-design"
+    "huashu-design",
+    "craft"
    ]
   },
   "design.icons": {
