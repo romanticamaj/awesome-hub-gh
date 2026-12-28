@@ -2,25 +2,25 @@
 
 # 🗺️ Awesome Hub GH — Gary Hsieh 的開源 AI 工具 awesome 清單總覽
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![lists](https://img.shields.io/badge/lists-7-purple) ![tools](https://img.shields.io/badge/tools-403-blue) ![data](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![lists](https://img.shields.io/badge/lists-7-purple) ![tools](https://img.shields.io/badge/tools-436-blue) ![data](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green)
 
 [English](README.md)
 
 </div>
 
-**7 份 awesome 清單、共 403 個精選開源工具**——影片剪輯與 AI 影片生成、UI 動態 skill、音樂生成、影像生成、語音／TTS、AI agent 與音訊開發。每份清單都**依任務索引**（「我想要…→該用哪個 repo」）、**中英雙語**，並提供**機器可讀的 JSON**，AI agent 不用爬網頁就能挑工具。
+**7 份 awesome 清單、共 436 個精選開源工具**——影片剪輯與 AI 影片生成、UI 動態 skill、音樂生成、影像生成、語音／TTS、AI agent 與音訊開發。每份清單都**依任務索引**（「我想要…→該用哪個 repo」）、**中英雙語**，並提供**機器可讀的 JSON**，AI agent 不用爬網頁就能挑工具。
 
 這個 repo 是整個系列的**入口**，每份清單都有自己的 repo，點進去看：
 
 | 清單 | 收錄內容 | 工具數 | 熱門 | Repo |
 |---|---|--:|---|---|
-| 🎬 **[影片與動畫](https://github.com/romanticamaj/awesome-video-toolkit#readme)** | 依任務找到對的開源影片／動畫工具 | 114 | [yt-dlp](https://github.com/yt-dlp/yt-dlp), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [`awesome-video-toolkit`](https://github.com/romanticamaj/awesome-video-toolkit) |
-| 🌀 **[UI 動態與設計 Skill](https://github.com/romanticamaj/awesome-ui-motion-skills#readme)** | 給 AI agent 的動態、動畫與 UI 設計 skill 精選索引 | 89 | [Frontend Design (Anthropic)](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | [`awesome-ui-motion-skills`](https://github.com/romanticamaj/awesome-ui-motion-skills) |
-| 🎵 **[音樂生成](https://github.com/romanticamaj/awesome-music-gen-toolkit#readme)** | 生成、分軌、扒譜的開源音樂工具 | 29 | [Bark](https://github.com/suno-ai/bark), [Spleeter](https://github.com/deezer/spleeter), [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) | [`awesome-music-gen-toolkit`](https://github.com/romanticamaj/awesome-music-gen-toolkit) |
-| 🖼️ **[影像生成](https://github.com/romanticamaj/awesome-image-gen-toolkit#readme)** | 開源的圖片生成、編修與訓練工具 | 27 | [Stable Diffusion WebUI (A1111)](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [photocraft](https://github.com/storytold/photocraft) | [`awesome-image-gen-toolkit`](https://github.com/romanticamaj/awesome-image-gen-toolkit) |
-| 🎙️ **[聲音／TTS／語音控制](https://github.com/romanticamaj/awesome-voice-toolkit#readme)** | 開源的語音合成、聲音複製、變聲、語音辨識與人聲增強 | 57 | [VoiceStudio](https://github.com/debpalash/VoiceStudio), [Whisper](https://github.com/openai/whisper), [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | [`awesome-voice-toolkit`](https://github.com/romanticamaj/awesome-voice-toolkit) |
-| 🤖 **[AI Agent 與基礎設施](https://github.com/romanticamaj/awesome-agent-toolkit#readme)** | 寫程式的 agent、harness、skill，以及底下的電腦操作、瀏覽器、記憶、沙盒與評測 | 116 | [openclaw](https://github.com/openclaw/openclaw), [superpowers](https://github.com/obra/superpowers), [ECC](https://github.com/affaan-m/ECC) | [`awesome-agent-toolkit`](https://github.com/romanticamaj/awesome-agent-toolkit) |
-| 🎛️ **[音訊開發與 DAW](https://github.com/romanticamaj/awesome-audio-dev-toolkit#readme)** | 開源 DAW、DSP 效果器程式碼、外掛框架（JUCE、Web Audio）與音訊程式設計資源 | 16 | [lmms](https://github.com/LMMS/lmms), [soundcraft](https://github.com/storytold/soundcraft), [Chimera Vocal Synth](https://github.com/jamesondh/chimera-vocal-synth) | [`awesome-audio-dev-toolkit`](https://github.com/romanticamaj/awesome-audio-dev-toolkit) |
+| 🎬 **[影片與動畫](https://github.com/romanticamaj/awesome-video-toolkit#readme)** | 依任務找到對的開源影片／動畫工具 | 125 | [yt-dlp](https://github.com/yt-dlp/yt-dlp), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [`awesome-video-toolkit`](https://github.com/romanticamaj/awesome-video-toolkit) |
+| 🌀 **[UI 動態與設計 Skill](https://github.com/romanticamaj/awesome-ui-motion-skills#readme)** | 給 AI agent 的動態、動畫與 UI 設計 skill 精選索引 | 92 | [Frontend Design (Anthropic)](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | [`awesome-ui-motion-skills`](https://github.com/romanticamaj/awesome-ui-motion-skills) |
+| 🎵 **[音樂生成](https://github.com/romanticamaj/awesome-music-gen-toolkit#readme)** | 生成、分軌、扒譜的開源音樂工具 | 32 | [Bark](https://github.com/suno-ai/bark), [Spleeter](https://github.com/deezer/spleeter), [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) | [`awesome-music-gen-toolkit`](https://github.com/romanticamaj/awesome-music-gen-toolkit) |
+| 🖼️ **[影像生成](https://github.com/romanticamaj/awesome-image-gen-toolkit#readme)** | 開源的圖片生成、編修與訓練工具 | 28 | [Stable Diffusion WebUI (A1111)](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [photocraft](https://github.com/storytold/photocraft) | [`awesome-image-gen-toolkit`](https://github.com/romanticamaj/awesome-image-gen-toolkit) |
+| 🎙️ **[聲音／TTS／語音控制](https://github.com/romanticamaj/awesome-voice-toolkit#readme)** | 開源的語音合成、聲音複製、變聲、語音辨識與人聲增強 | 64 | [VoiceStudio](https://github.com/debpalash/VoiceStudio), [Whisper](https://github.com/openai/whisper), [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | [`awesome-voice-toolkit`](https://github.com/romanticamaj/awesome-voice-toolkit) |
+| 🤖 **[AI Agent 與基礎設施](https://github.com/romanticamaj/awesome-agent-toolkit#readme)** | 寫程式的 agent、harness、skill，以及底下的電腦操作、瀏覽器、記憶、沙盒與評測 | 126 | [openclaw](https://github.com/openclaw/openclaw), [superpowers](https://github.com/obra/superpowers), [ECC](https://github.com/affaan-m/ECC) | [`awesome-agent-toolkit`](https://github.com/romanticamaj/awesome-agent-toolkit) |
+| 🎛️ **[音訊開發與 DAW](https://github.com/romanticamaj/awesome-audio-dev-toolkit#readme)** | 開源 DAW、DSP 效果器程式碼、外掛框架（JUCE、Web Audio）與音訊程式設計資源 | 17 | [lmms](https://github.com/LMMS/lmms), [soundcraft](https://github.com/storytold/soundcraft), [Chimera Vocal Synth](https://github.com/jamesondh/chimera-vocal-synth) | [`awesome-audio-dev-toolkit`](https://github.com/romanticamaj/awesome-audio-dev-toolkit) |
 
 ## 依任務找工具
 
