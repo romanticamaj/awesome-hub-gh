@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-28",
  "tasks": {
   "plan": {
    "en": "Planning",
@@ -54,15 +54,17 @@
     "video"
    ],
    "tools": [
+    "video-editing-as-coding",
     "opencut",
     "video-use",
+    "concat",
+    "filmcraft",
     "moviepy",
+    "davinci-resolve-mcp",
     "openchatcut",
     "agent-plugin",
     "ffmpeg",
-    "hyperframes",
-    "davinci-resolve-mcp",
-    "video-editing-as-coding"
+    "hyperframes"
    ]
   },
   "edit.reframe": {
@@ -82,8 +84,9 @@
     "video"
    ],
    "tools": [
-    "ai-youtube-shorts-generator",
-    "autoclip"
+    "autoclip",
+    "openshorts",
+    "ai-youtube-shorts-generator"
    ]
   },
   "captions": {
@@ -110,17 +113,19 @@
     "videocaptioner",
     "whisperx",
     "autocut",
+    "whisper-cpp",
     "handy",
+    "funasr",
     "fluidvoice",
-    "fun-asr",
-    "fireredasr2s",
-    "asr-crosscheck",
-    "haoji",
-    "blackbear-asr",
-    "listenmiao",
     "hex-dictation",
     "cicada",
-    "taiwan-tongues-asr-ce"
+    "fun-asr",
+    "fireredasr2s",
+    "taiwan-tongues-asr-ce",
+    "blackbear-asr",
+    "listenmiao",
+    "asr-crosscheck",
+    "haoji"
    ]
   },
   "captions.word-timing": {
@@ -154,7 +159,8 @@
    "tools": [
     "buzz",
     "videocaptioner",
-    "videolingo"
+    "videolingo",
+    "opencreator"
    ]
   },
   "audio": {
@@ -175,9 +181,9 @@
    "tools": [
     "earshot",
     "video-scoring",
+    "audio-studio-mcp",
     "audiocraft",
     "stable-audio-tools",
-    "audio-studio-mcp",
     "bark"
    ]
   },
@@ -198,8 +204,8 @@
    ],
    "tools": [
     "deepfilternet",
-    "openaudiofix",
-    "inworld-voice-isolator"
+    "inworld-voice-isolator",
+    "openaudiofix"
    ]
   },
   "audio.loudness": {
@@ -224,6 +230,7 @@
     "demucs",
     "spleeter",
     "ultimate-vocal-remover",
+    "asteroid",
     "deformer"
    ]
   },
@@ -243,27 +250,28 @@
     "video"
    ],
    "tools": [
+    "opus-5-6-blender-motion-graphics-skill",
     "open-design",
     "remotion",
     "video-shotcraft",
     "openmotion",
-    "remotion-skills",
-    "fframes",
-    "motion-skills",
     "cinetic",
+    "remotion-skills",
+    "huashu-art-motion",
+    "fframes",
+    "claude-animated-shorts",
+    "claude-animation-skills",
+    "huashu-motion",
+    "motion-skills",
+    "cinecode",
+    "lumreels",
+    "zerochrome",
     "motion-canvas",
     "anidoodle",
     "openmontage",
     "hyperframes",
     "lemo-opuscar",
-    "mg-styles-15",
-    "huashu-motion",
-    "cinecode",
-    "claude-animated-shorts",
-    "claude-animation-skills",
-    "lumreels",
-    "zerochrome",
-    "opus-5-6-blender-motion-graphics-skill"
+    "mg-styles-15"
    ]
   },
   "motion.web-animation": {
@@ -281,13 +289,14 @@
     "papercraft",
     "claudedesignskills",
     "scroll-experience-skill",
+    "transitions-dev",
     "scroll-craft",
+    "reanimate",
+    "papermorph",
+    "scrolltide-ai-studio-skill",
     "motion-dev-animations-skill",
     "animate-skill",
-    "css-animation-skill",
-    "transitions-dev",
-    "reanimate",
-    "scrolltide-ai-studio-skill"
+    "css-animation-skill"
    ]
   },
   "motion.keyframe-editor": {
@@ -345,6 +354,7 @@
    ],
    "tools": [
     "motion-canvas",
+    "stickman-video-director",
     "explainer-video"
    ]
   },
@@ -392,10 +402,10 @@
    ],
    "tools": [
     "blender-mcp",
-    "blender-claymation-skill",
     "blender-skills",
     "physika",
     "opus-5-6-blender-motion-graphics-skill",
+    "blender-claymation-skill",
     "video-editing-as-coding"
    ]
   },
@@ -430,8 +440,8 @@
     "hunyuanvideo",
     "ltx-video",
     "ltx-2",
-    "fastvideo",
     "freevideo",
+    "fastvideo",
     "sparkdiffusion"
    ]
   },
@@ -456,9 +466,9 @@
     "video"
    ],
    "tools": [
+    "langcore-live2d-studio",
     "ultralight-digital-human",
     "livetalk",
-    "langcore-live2d-studio",
     "openheygen"
    ]
   },
@@ -502,7 +512,9 @@
    "domains": [
     "video"
    ],
-   "tools": []
+   "tools": [
+    "practical-rife"
+   ]
   },
   "fx.matting": {
    "en": "Background removal",
@@ -547,22 +559,22 @@
     "unslop",
     "anthropic-frontend-design",
     "ui-ux-pro-max-skill",
+    "taste-skill",
+    "impeccable",
+    "unslop-anything",
     "make-interfaces-feel-better",
     "ibelick-skills",
-    "styleseed",
-    "impeccable",
-    "taste-skill",
-    "unprompted",
-    "unslop-anything",
     "unslop-ui",
     "superdesign-skill",
+    "styleseed",
     "genjutsu",
-    "redesign-skill",
+    "tastelab",
+    "unprompted",
     "refactoring-ui-skill",
-    "emilkowalski-skills",
+    "redesign-skill",
     "swiftui-design-skill",
     "mobile-taste-skill",
-    "tastelab"
+    "emilkowalski-skills"
    ]
   },
   "design.motion-principles": {
@@ -575,10 +587,10 @@
    "tools": [
     "lottiefiles-motion-design-skill",
     "ibelick-skills",
-    "design-motion-principles",
-    "pixelfx",
     "genjutsu",
-    "emilkowalski-skills"
+    "emilkowalski-skills",
+    "pixelfx",
+    "design-motion-principles"
    ]
   },
   "design.workspace": {
@@ -609,8 +621,9 @@
     "blender-claymation-skill",
     "anidoodle",
     "lemo-opuscar",
+    "papercraft",
     "mg-styles-15",
-    "papercraft"
+    "cpp-3d-styles"
    ]
   },
   "render": {
@@ -668,8 +681,8 @@
     "video"
    ],
    "tools": [
-    "pyscenedetect",
-    "clipy"
+    "clipy",
+    "pyscenedetect"
    ]
   },
   "pipeline": {
@@ -701,8 +714,10 @@
     "video"
    ],
    "tools": [
+    "toonflow-app",
     "waoowaoo",
     "vimax",
+    "openfilm",
     "maestro",
     "viralforge"
    ]
@@ -722,7 +737,9 @@
     "video"
    ],
    "tools": [
-    "yt-dlp"
+    "yt-dlp",
+    "vidbee",
+    "youtube-transcript-skills"
    ]
   },
   "meta": {
@@ -752,6 +769,7 @@
    "tools": [
     "awesome-claude-video-skills",
     "awesome-blender-seedance-workflow-usecases",
+    "awesome-design-md",
     "awesome-claude-skills-travisvn",
     "claude-code-frontend-design-toolkit",
     "awesome-claude-design",
@@ -760,6 +778,7 @@
     "awesome-python-scientific-audio",
     "awesome-ai-voice",
     "awesome-llm-apps",
+    "ai-agent-book",
     "awesome-ai-agents",
     "awesome-musicdsp",
     "openaudio",
@@ -782,11 +801,11 @@
     "motion"
    ],
    "tools": [
-    "software-mansion-skills",
+    "mobile-taste-skill",
     "emilkowalski-skills",
-    "expo-skills",
     "platform-design-skills",
-    "mobile-taste-skill"
+    "expo-skills",
+    "software-mansion-skills"
    ]
   },
   "ui.shaders": {
@@ -796,11 +815,13 @@
     "motion"
    ],
    "tools": [
+    "react-bits",
+    "liquid-glass",
     "shaders",
+    "libraries-dev",
     "paper-shaders",
     "pixelcore",
-    "react-bits",
-    "libraries-dev"
+    "cloud-lab"
    ]
   },
   "ui.design-system": {
@@ -812,34 +833,36 @@
    "tools": [
     "ui-ux-pro-max-skill",
     "ibelick-skills",
+    "superdesign-skill",
     "generate-icons",
-    "nothing-design-skill",
-    "material-3-skill",
-    "naksha-studio",
-    "tailwind-v4-shadcn-skill",
-    "shadcnblocks-skill",
-    "shadcn-claude-skill",
-    "swiss-design-system",
-    "ux-ui-agent-skills",
-    "design-system-ops",
-    "stitch-skills",
+    "diagram-design",
     "react-bits",
+    "stitch-skills",
+    "ai-design-skills",
+    "apple-design-skill",
     "cult-ui",
     "motion-primitives",
-    "libraries-dev",
-    "animate-ui",
-    "aceternity-ui",
-    "skillry",
-    "superdesign-skill",
-    "ai-design-skills",
     "interface-design",
+    "animate-ui",
+    "nothing-design-skill",
     "dashboard-design-skill",
-    "craft",
-    "dembrandt-skills",
-    "expo-skills",
+    "material-3-skill",
     "mobile-app-ui-design",
     "platform-design-skills",
-    "material-design-3-ui-skill"
+    "material-design-3-ui-skill",
+    "naksha-studio",
+    "dembrandt-skills",
+    "tailwind-v4-shadcn-skill",
+    "shadcnblocks-skill",
+    "skillry",
+    "shadcn-claude-skill",
+    "aceternity-ui",
+    "swiss-design-system",
+    "expo-skills",
+    "craft",
+    "libraries-dev",
+    "ux-ui-agent-skills",
+    "design-system-ops"
    ]
   },
   "ui.tokens": {
@@ -850,10 +873,10 @@
    ],
    "tools": [
     "ibelick-skills",
+    "refactoring-ui-skill",
     "ux-ui-agent-skills",
     "design-system-ops",
-    "design-tokens-skill",
-    "refactoring-ui-skill"
+    "design-tokens-skill"
    ]
   },
   "ui.figma-handoff": {
@@ -863,10 +886,10 @@
     "motion"
    ],
    "tools": [
+    "ai-design-skills",
     "claude2figma",
     "claude-code-design-skills",
-    "figma-skill",
-    "ai-design-skills"
+    "figma-skill"
    ]
   },
   "ui.prototyping": {
@@ -877,10 +900,11 @@
    ],
    "tools": [
     "ibelick-skills",
-    "huashu-design",
-    "craft",
-    "origami-oss",
     "tastelab",
+    "huashu-design",
+    "onlook",
+    "origami-oss",
+    "craft",
     "html-canvas"
    ]
   },
@@ -891,8 +915,8 @@
     "motion"
    ],
    "tools": [
-    "generate-icons",
-    "icon-design"
+    "icon-design",
+    "generate-icons"
    ]
   },
   "music": {
@@ -912,7 +936,8 @@
    "tools": [
     "ace-step-1-5",
     "audiocraft",
-    "stable-audio-tools"
+    "stable-audio-tools",
+    "remiqora"
    ]
   },
   "music.song": {
@@ -924,15 +949,15 @@
    "tools": [
     "ace-step-1-5",
     "yue",
+    "ace-music-v1-flash",
     "ace-step",
     "heartlib",
     "yue2-studio",
     "diffrhythm",
     "claude-ai-music-skills",
+    "audio-studio-mcp",
     "songgeneration-studio",
-    "suno-toolkits",
-    "ace-music-v1-flash",
-    "audio-studio-mcp"
+    "suno-toolkits"
    ]
   },
   "music.singing": {
@@ -963,6 +988,7 @@
     "music"
    ],
    "tools": [
+    "miditok",
     "music-skill",
     "tempu"
    ]
@@ -975,7 +1001,9 @@
    ],
    "tools": [
     "basic-pitch",
-    "dettato"
+    "neuralnote",
+    "dettato",
+    "oh-sheet"
    ]
   },
   "music.analysis": {
@@ -984,7 +1012,11 @@
    "domains": [
     "music"
    ],
-   "tools": []
+   "tools": [
+    "librosa",
+    "pyaudioanalysis",
+    "essentia"
+   ]
   },
   "music.toolkit": {
    "en": "Training / research toolkits",
@@ -1058,6 +1090,7 @@
     "sd-webui-a1111",
     "fooocus",
     "invokeai",
+    "satori",
     "sd-webui-forge",
     "swarmui"
    ]
@@ -1074,11 +1107,12 @@
     "stability-generative-models",
     "flux",
     "awesome-nano-banana-pro-prompts",
+    "ian-xiaohei-illustrations",
     "qwen-image",
+    "sensenova-u1",
     "gpt-image2-skill",
     "moss-image",
     "illo-skill",
-    "sensenova-u1",
     "flux-3-image-klein"
    ]
   },
@@ -1103,12 +1137,12 @@
    "tools": [
     "photocraft",
     "hivisionidphotos",
+    "unlimited-svg",
     "openphotoagent",
     "diffusers",
     "qwen-image",
-    "invokeai",
-    "unlimited-svg",
-    "flux-3-image-klein"
+    "flux-3-image-klein",
+    "invokeai"
    ]
   },
   "image.train": {
@@ -1139,6 +1173,8 @@
    "tools": [
     "videolingo",
     "gpt-sovits",
+    "audio-cpp",
+    "reverb-tts",
     "vibevoice",
     "dia",
     "voicestudio",
@@ -1149,6 +1185,8 @@
     "chatterbox",
     "index-tts",
     "cosyvoice",
+    "ebook2audiobook",
+    "sherpa-onnx",
     "f5-tts",
     "kokoro",
     "higgs-audio",
@@ -1159,13 +1197,11 @@
     "yovoice",
     "coqui-tts",
     "breeze-tts",
+    "breeze-tts-2-cpp",
+    "glassvoice",
     "breeze-tts-zhtw",
     "bluemagpie-tts-v2",
-    "audio-cpp",
-    "breeze-tts-2-cpp",
-    "reverb-tts",
-    "taiwanese-hokkien-tts",
-    "glassvoice"
+    "taiwanese-hokkien-tts"
    ]
   },
   "voice.clone": {
@@ -1178,17 +1214,17 @@
     "gpt-sovits",
     "openvoice",
     "omnivoice",
+    "audio-cpp",
+    "hachimic",
+    "reverb-tts",
+    "voice-studio-nasa8x",
     "fish-speech",
     "chatterbox",
     "index-tts",
     "cosyvoice",
     "f5-tts",
     "coqui-tts",
-    "audio-cpp",
-    "breeze-tts-2-cpp",
-    "reverb-tts",
-    "hachimic",
-    "voice-studio-nasa8x"
+    "breeze-tts-2-cpp"
    ]
   },
   "voice.conversion": {
@@ -1211,8 +1247,8 @@
    "tools": [
     "vibevoice",
     "dia",
-    "chattts",
-    "liquidlilly-stack"
+    "liquidlilly-stack",
+    "chattts"
    ]
   },
   "voice.agent": {
@@ -1224,10 +1260,11 @@
    "tools": [
     "livekit-agents",
     "ten-framework",
+    "luna-translator",
     "qwen-audio-agent",
     "parlor",
-    "amphionlive",
-    "haru"
+    "haru",
+    "amphionlive"
    ]
   },
   "audio.spatial": {
@@ -1257,12 +1294,13 @@
     "codex",
     "openhands",
     "openinterpreter",
+    "open-code-review",
+    "codewhale",
     "continue",
+    "jcode",
     "prime-agent",
     "dyad",
-    "opencomputer",
-    "open-code-review",
-    "jcode"
+    "opencomputer"
    ]
   },
   "agent.personal": {
@@ -1292,17 +1330,18 @@
    "tools": [
     "ecc",
     "deepseek-harness",
+    "dify",
     "pi",
     "ruflo",
     "metagpt",
     "openfang",
     "openharness",
     "omnigent",
+    "alma",
     "ouroboros",
     "docker-agent",
     "agentverse-os",
-    "single-agent-loop-kit",
-    "alma"
+    "single-agent-loop-kit"
    ]
   },
   "agent.orchestration": {
@@ -1312,28 +1351,29 @@
     "agents"
    ],
    "tools": [
-    "cc-switch",
+    "alma",
     "orca",
+    "cc-switch",
     "paperclip",
     "t3code",
     "oh-my-openagent",
     "multica",
     "oh-my-claudecode",
     "aionui",
+    "paseo",
     "happy",
     "agent-orchestrator",
+    "worktrunk",
     "firstmate",
     "openrig",
     "claude-squad",
+    "orkas",
     "codeg",
     "openclaw-control-center",
-    "tmux-claude-hatch",
-    "claude-sessions",
-    "paseo",
-    "worktrunk",
-    "alma",
     "openfactory",
-    "matter"
+    "tmux-claude-hatch",
+    "matter",
+    "claude-sessions"
    ]
   },
   "agent.workflow": {
@@ -1364,21 +1404,21 @@
     "gstack",
     "caveman",
     "agent-skills",
+    "cloudflare-security-audit-skill",
+    "craft-anything",
+    "wshobson-agents",
     "awesome-cursorrules",
+    "skillspector",
     "pm-skills",
-    "agents-md",
+    "planning-with-files",
     "skills",
+    "agents-md",
+    "janestreet-agent-skills",
     "agent-skills-for-context-engineering",
     "slavingia-skills",
-    "agent-master-skills",
-    "autoskill",
-    "planning-with-files",
-    "skillspector",
-    "cloudflare-security-audit-skill",
     "skillshare",
-    "craft-anything",
-    "janestreet-agent-skills",
-    "wshobson-agents"
+    "agent-master-skills",
+    "autoskill"
    ]
   },
   "agent.research": {
@@ -1388,10 +1428,10 @@
     "agents"
    ],
    "tools": [
+    "last30days-skill",
     "deepresearch",
     "autoresearchclaw",
-    "omni-research",
-    "last30days-skill"
+    "omni-research"
    ]
   },
   "infra": {
@@ -1414,10 +1454,10 @@
     "omniget",
     "computer",
     "phone-harness",
-    "sim-use",
-    "macos-harness",
     "skyfall",
+    "sim-use",
     "divemakeup",
+    "macos-harness",
     "open-skydive",
     "flashcua"
    ]
@@ -1429,10 +1469,16 @@
     "agents"
    ],
    "tools": [
+    "firecrawl",
+    "agent-reach",
+    "browser-use",
+    "scrapling",
+    "agent-browser",
+    "playwright-mcp",
     "jev-ultrafast",
+    "reverse-api-engineer",
     "dev-browser",
     "browser-agent",
-    "agent-browser",
     "blood-browser"
    ]
   },
@@ -1444,14 +1490,14 @@
    ],
    "tools": [
     "claude-mem",
+    "hindsight",
     "mem0",
     "openviking",
     "agentmemory",
     "memori",
     "ai-memory",
     "honcho",
-    "mirix",
-    "hindsight"
+    "mirix"
    ]
   },
   "infra.context": {
@@ -1461,10 +1507,11 @@
     "agents"
    ],
    "tools": [
+    "graphify",
     "codegraph",
+    "tokeneconomizer",
     "mgrep",
-    "octocode",
-    "tokeneconomizer"
+    "octocode"
    ]
   },
   "infra.sandbox": {
@@ -1475,8 +1522,8 @@
    ],
    "tools": [
     "nemoclaw",
-    "sandbox-runtime",
     "opensandbox",
+    "sandbox-runtime",
     "cloudroom"
    ]
   },
@@ -1490,8 +1537,8 @@
     "langfuse",
     "promptfoo",
     "agent-lightning",
-    "commerceagentbench",
-    "awesome-evals"
+    "awesome-evals",
+    "commerceagentbench"
    ]
   },
   "infra.protocol": {
@@ -1511,7 +1558,10 @@
    "domains": [
     "agents"
    ],
-   "tools": []
+   "tools": [
+    "litellm",
+    "claude-code-router"
+   ]
   },
   "daw": {
    "en": "DAWs & editors",
@@ -1530,7 +1580,10 @@
    "tools": [
     "lmms",
     "soundcraft",
+    "ableton-mcp",
     "opendaw",
+    "lynx-share",
+    "nota",
     "radium",
     "devicedaw"
    ]
@@ -1561,8 +1614,8 @@
    ],
    "tools": [
     "tuna",
-    "zllimiter",
-    "overtone"
+    "overtone",
+    "zllimiter"
    ]
   },
   "dsp.synthesis": {
@@ -1601,7 +1654,9 @@
    "domains": [
     "audio-dev"
    ],
-   "tools": []
+   "tools": [
+    "jamulus"
+   ]
   }
  }
 }
