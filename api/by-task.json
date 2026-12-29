@@ -572,7 +572,10 @@
     "unprompted",
     "refactoring-ui-skill",
     "redesign-skill",
+    "no-slop-ui",
+    "design-anti-slop",
     "swiftui-design-skill",
+    "no-slop-design",
     "mobile-taste-skill",
     "emilkowalski-skills"
    ]
@@ -844,6 +847,7 @@
     "motion-primitives",
     "interface-design",
     "animate-ui",
+    "affectui",
     "nothing-design-skill",
     "dashboard-design-skill",
     "material-3-skill",
@@ -874,6 +878,7 @@
    "tools": [
     "ibelick-skills",
     "refactoring-ui-skill",
+    "no-slop-design",
     "ux-ui-agent-skills",
     "design-system-ops",
     "design-tokens-skill"
@@ -901,6 +906,8 @@
    "tools": [
     "ibelick-skills",
     "tastelab",
+    "no-slop-ui",
+    "design-anti-slop",
     "huashu-design",
     "onlook",
     "origami-oss",
